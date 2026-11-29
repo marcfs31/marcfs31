@@ -2,9 +2,9 @@
 
 # Hi, I'm Marc Fors 👋
 
-### 🤖 AI Software Engineer · 📍 Barcelona, EU citizen · 🟢 Available now
+### 🤖 CEO & CTO | AI Software Engineer at Fors Corp · 📍 Barcelona, EU citizen · 🟢 Available now
 
-[![AI Software Engineer](https://img.shields.io/badge/AI%20Software%20Engineer-16C7B0?style=for-the-badge)](https://marcfors.com)
+[![CEO & CTO · AI Software Engineer](https://img.shields.io/badge/CEO%20%26%20CTO%20%C2%B7%20AI%20Software%20Engineer-16C7B0?style=for-the-badge)](https://forscorp.es)
 [![Barcelona · Remote EU](https://img.shields.io/badge/Barcelona%20%C2%B7%20Remote%20EU-0d0d10?style=for-the-badge)](https://marcfors.com)
 [![Open to work](https://img.shields.io/badge/Open%20to%20work-2ea043?style=for-the-badge)](mailto:developer@marcfors.com)
 
@@ -20,7 +20,9 @@
 
 ## 🤖 About
 
-I build **complete products with LLM agents as my delivery team**. I run **Claude Code**, **Codex**, **Cursor** and **Grok** against versioned rules, wire an **MCP server** into every repo, route each task to the model suited to it, and gate everything they produce through **CI** before it merges.
+**CEO & CTO | AI Software Engineer at [Fors Corp](https://forscorp.es).** I founded Fors Corp, and I build **complete products with LLM agents as my delivery team**. I run **Claude Code**, **Codex**, **Cursor** and **Grok** against versioned rules, wire an **MCP server** into every repo, route each task to the model suited to it, and gate everything they produce through **CI** before it merges.
+
+[Fors Corp](https://www.linkedin.com/company/forscorp-es) helps mid-size online shops see where they stand on accessibility, speed and compliance — what to fix first and how much work that takes. We measure each page against **WCAG 2.2 AA** (mapped to the European standard EN 301 549) and performance best practices. We don't promise compliance: we say what we measured and what still needs review. Start at [forscorp.es](https://forscorp.es).
 
 Before that: **7+ years** shipping enterprise web applications across observability, fintech, banking and government — mostly React/TypeScript, with earlier full-stack Java.
 
@@ -59,8 +61,8 @@ Go · Rust · TypeScript · Python — shipped with CI on every merge.
 
 ## 💼 Experience
 
-**🚀 AI Software Engineer — [Fors Corp](https://github.com/Fors-Corp)** · *Dec 2025 – present*  
-Building complete products solo with LLM agents as the delivery team: a shared design system and an observability agent with its own ML scoring module.
+**🚀 CEO & CTO · AI Software Engineer — [Fors Corp](https://github.com/Fors-Corp)** · *Dec 2025 – present*  
+I founded [Fors Corp](https://forscorp.es) and lead it as CEO & CTO while working as AI Software Engineer. I ship complete products with LLM agents as the delivery team: a shared design system and an observability agent with its own ML scoring module. The company helps mid-size online shops measure accessibility, speed and compliance, and see what to fix first ([forscorp.es](https://forscorp.es)).
 
 **Software Engineer — Dynatrace** · *May 2022 – Nov 2025*  
 Frontend for Dashboards and Notebooks: Angular, then React and TypeScript. Built a shared frontend library used by both products. Led work from technical design through release. Mentored new engineers, raised automated test coverage by **~20%** on a critical project, and cut the integration-test suite so Jenkins ran faster.
