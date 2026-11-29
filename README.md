@@ -20,7 +20,7 @@
 
 ## 🤖 About
 
-**CEO & CTO | AI Software Engineer at [Fors Corp](https://forscorp.es).** I founded Fors Corp, and I build **complete products with LLM agents as my delivery team**. I run **Claude Code**, **Codex**, **Cursor** and **Grok** against versioned rules, wire an **MCP server** into every repo, route each task to the model suited to it, and gate everything they produce through **CI** before it merges.
+**CEO & CTO | AI Software Engineer at [Fors Corp](https://forscorp.es).** I founded Fors Corp in November 2026, and I build **complete products with LLM agents as my delivery team**. I run **Claude Code**, **Codex**, **Cursor** and **Grok** against versioned rules, wire an **MCP server** into every repo, route each task to the model suited to it, and gate everything they produce through **CI** before it merges.
 
 [Fors Corp](https://www.linkedin.com/company/forscorp-es) helps mid-size online shops see where they stand on accessibility, speed and compliance — what to fix first and how much work that takes. We measure each page against **WCAG 2.2 AA** (mapped to the European standard EN 301 549) and performance best practices. We don't promise compliance: we say what we measured and what still needs review. Start at [forscorp.es](https://forscorp.es).
 
@@ -61,8 +61,11 @@ Go · Rust · TypeScript · Python — shipped with CI on every merge.
 
 ## 💼 Experience
 
-**🚀 CEO & CTO · AI Software Engineer — [Fors Corp](https://github.com/Fors-Corp)** · *Dec 2025 – present*  
-I founded [Fors Corp](https://forscorp.es) and lead it as CEO & CTO while working as AI Software Engineer. I ship complete products with LLM agents as the delivery team: a shared design system and an observability agent with its own ML scoring module. The company helps mid-size online shops measure accessibility, speed and compliance, and see what to fix first ([forscorp.es](https://forscorp.es)).
+**🚀 CEO & CTO — [Fors Corp](https://github.com/Fors-Corp)** · *Nov 2026 – present*  
+I founded [Fors Corp](https://forscorp.es) in November 2026 and lead it as CEO & CTO. The company helps mid-size online shops measure accessibility, speed and compliance, and see what to fix first ([forscorp.es](https://forscorp.es)).
+
+**🚀 AI Software Engineer — [Fors Corp](https://github.com/Fors-Corp)** · *Dec 2025 – present*  
+I ship complete products with LLM agents as the delivery team: a shared design system and an observability agent with its own ML scoring module.
 
 **Software Engineer — Dynatrace** · *May 2022 – Nov 2025*  
 Frontend for Dashboards and Notebooks: Angular, then React and TypeScript. Built a shared frontend library used by both products. Led work from technical design through release. Mentored new engineers, raised automated test coverage by **~20%** on a critical project, and cut the integration-test suite so Jenkins ran faster.
