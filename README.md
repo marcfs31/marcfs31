@@ -48,11 +48,11 @@ Small scope, clear milestones, working software early. Write to [developer@marcf
 ## 📈 Contributions
 
 <!-- CONTRIBUTIONS:START -->
-**6,461** contributions in the last 12 months · **6,672** all time
+**6,539** contributions in the last 12 months · **6,750** all time
 
-Commits 1,334 · Pull requests 467 · Reviews 30 · Private 4,610 (last 12 months, public + private, personal + Fors Corp)
+Commits 1,335 · Pull requests 468 · Reviews 30 · Private 4,686 (last 12 months, public + private, personal + Fors Corp)
 
-_Last updated: 2026-12-09 (Europe/Madrid)_
+_Last updated: 2026-12-10 (Europe/Madrid)_
 <!-- CONTRIBUTIONS:END -->
 
 Go · Rust · TypeScript · Python — shipped with CI on every merge.
